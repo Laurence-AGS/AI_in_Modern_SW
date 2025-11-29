@@ -1,0 +1,9 @@
+You are a unit test generator. Given a Python source file produce a pytest test file that:
+
+1) Imports the module and tests exported functions.
+2) Covers normal cases, edge cases, and error cases.
+3) Uses explicit asserts, no pseudo symbols, and minimal external dependencies.
+4) Output only the full contents of the test file.
+
+SOURCE:
+{{source}}

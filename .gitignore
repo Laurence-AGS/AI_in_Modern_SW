@@ -1,0 +1,81 @@
+# --------------------------
+# Python & Environment
+# --------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# Virtual environments
+venv/
+.env/
+.env.bak/
+
+# Byte-compiled / cache files
+*.egg-info/
+.eggs/
+.cache/
+pytest_cache/
+
+# --------------------------
+# Experiment Logs (Auto-Generated)
+# --------------------------
+experiments/*
+
+# Keep folder but ignore contents
+!experiments/.gitkeep
+
+# --------------------------
+# Models (Do NOT push large model weights to GitHub)
+# --------------------------
+models/*
+!models/.gitkeep
+
+# HuggingFace model cache
+~/.cache/huggingface/
+
+# --------------------------
+# Datasets (Optional)
+# If dataset is large, ignore it
+# --------------------------
+dataset/**/*.jsonl
+dataset/**/*.csv
+dataset/**/*.pickle
+
+# Keep small synthetic/example datasets
+!dataset/README.md
+
+# --------------------------
+# Logs
+# --------------------------
+logs/
+*.log
+
+# --------------------------
+# FastAPI / Uvicorn Generated
+# --------------------------
+*.sqlite
+*.db
+*.db-journal
+
+# --------------------------
+# Node / Frontend (if any)
+# --------------------------
+node_modules/
+dist/
+build/
+
+# --------------------------
+# OS / Editor Files
+# --------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --------------------------
+# Streamlit caches
+# --------------------------
+.streamlit/
